@@ -1,10 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
+    <meta name="description" content="Site pessoal com informações sobre mim, minhas habilidades e formas de contato.">
+    <meta name="author" content="Victor Hugo Vieira Tavares dos Reis">
+    <link rel="icon" href="WhatsApp Image 2026-04-30 at 21.26.45.jpeg">
     <meta charset="UTF-8">
     <link rel="stylesheet" href="css/style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contato</title>
 </head>
 <body>
 <nav>
@@ -17,16 +20,23 @@
     <section>
     <form>
 
-    <label>Nome:</label>
-    <input type="text" required><br>
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" required><br>
 
-    <label>Email:</label>
-    <input type="email" required><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" required><br>
 
-    <label>Motivo de contato:</label>
-    <input type="radio" name="motivo"> Dúvida
-    <input type="radio" name="motivo"> Trabalho
-    <input type="radio" name="motivo"> Amizade
+    <p>Motivo de contato:</p>
+
+    <input type="radio" id="duvida" name="motivo">
+    <label for="duvida">Dúvida</label>
+
+    <input type="radio" id="trabalho" name="motivo">
+    <label for="trabalho">Trabalho</label>
+
+    <input type="radio" id="amizade" name="motivo">
+    <label for="amizade">Amizade</label>
+
     <br>
 
     <input type="submit" value="Enviar">
